@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pinhaisnoticias.com.br/sitemap.xml
